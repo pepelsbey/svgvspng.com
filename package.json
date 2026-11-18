@@ -9,7 +9,7 @@
 		"build": "rm -rf dist && eleventy"
 	},
 	"browserslist": [
-		"baseline widely available, safari 15"
+		"baseline widely available"
 	],
 	"stylelint": {
 		"extends": [

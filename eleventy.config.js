@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { bundle as lightningcssBundle, browserslistToTargets, Features } from 'lightningcss';
+import { bundle as lightningcssBundle, browserslistToTargets } from 'lightningcss';
 import { load as yamlLoad } from 'js-yaml';
 import packageJson from './package.json' with { type: 'json' };
 
@@ -25,7 +25,6 @@ export default (config) => {
 			minify: true,
 			sourceMap: false,
 			targets: browserslistToTargets(packageJson.browserslist),
-			include: Features.MediaQueries | Features.Nesting | Features.LightDark,
 		});
 	};
 

@@ -1,15 +1,8 @@
 .page {
-	--background: #ffffff;
-	--text: #1c1b22;
+	--background: light-dark(#ffffff, #1c1b22);
+	--text: light-dark(#1c1b22, #ffffff);
 
-	color-scheme: light;
-
-	@media (prefers-color-scheme: dark) {
-		--background: #1c1b22;
-		--text: #ffffff;
-
-		color-scheme: dark;
-	}
+	color-scheme: light dark;
 }
 
 .page {
@@ -22,5 +15,6 @@
 	margin: 0;
 	height: 100%;
 	font-weight: 600;
+	font-size-adjust: from-font;
 	font-family: 'Shantell Sans', sans-serif;
 }

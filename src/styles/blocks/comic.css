@@ -3,7 +3,7 @@
 	inset: 0;
 	margin: auto;
 	width: calc(100vw - 4rem);
-	height: calc(100vh - 12rem);
+	height: calc(100dvh - 12rem);
 
 	@media (prefers-color-scheme: dark) {
 		filter: invert(1);
