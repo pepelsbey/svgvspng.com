@@ -43,6 +43,36 @@
 	background-color: var(--text);
 	color: var(--background);
 	line-height: 1.5;
+	transform-origin: 1rem 1rem;
+	transition-behavior: allow-discrete;
+	transition-duration: 0.1s;
+	transition-property: opacity, transform, display, overlay;
+	transition-timing-function: ease-out;
+	opacity: 0;
+
+	@media (prefers-reduced-motion: no-preference) {
+		transform: scale(0.9);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		transition-duration: 0.05s;
+	}
+
+	&:popover-open {
+		opacity: 1;
+
+		@starting-style {
+			opacity: 0;
+		}
+
+		@media (prefers-reduced-motion: no-preference) {
+			transform: scale(1);
+
+			@starting-style {
+				transform: scale(0.9);
+			}
+		}
+	}
 
 	a {
 		color: inherit;
