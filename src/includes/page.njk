@@ -17,6 +17,7 @@
 			class="info__button"
 			type="button"
 			popovertarget="info"
+			aria-label="{{ labels.open }}"
 		>I</button>
 		<div class="info__description" id="info" popover>
 			{{ content | safe }}
@@ -25,6 +26,7 @@
 				data-type="close"
 				type="button"
 				popovertarget="info"
+				aria-label="{{ labels.close }}"
 			>X</button>
 		</div>
 	</div>

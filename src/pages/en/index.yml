@@ -1,2 +1,5 @@
 lang: en
 description: A single-frame comic that makes you think about the difference between SVG and PNG image formats.
+labels:
+  open: About
+  close: Close

@@ -1,2 +1,5 @@
 lang: de
 description: Ein Einzelbild-Comic, der Sie zum Nachdenken über den Unterschied zwischen den Bildformaten SVG und PNG anregt.
+labels:
+  open: Über den Comic
+  close: Schließen
