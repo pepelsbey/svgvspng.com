@@ -1,5 +1,8 @@
 # SVG vs PNG
 
+> [!WARNING]
+> This project is archived and now lives at [pepelsbey.dev/projects/svg-vs-png/](https://pepelsbey.dev/projects/svg-vs-png/).
+
 > A: Sometimes SVG is superior for illustrations gradients anything with text, maps, graphs logos…
 
 > B: Nope! Always PNG! PNG only!!! No thinking required!! I love PNG. PNG! PNG!
